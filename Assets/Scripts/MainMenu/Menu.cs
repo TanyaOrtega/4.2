@@ -9,6 +9,8 @@ public class Menu : MonoBehaviour
     public void EmpezarElJuego()
     {
         SceneManager.LoadScene(SceneManager.GetActiveScene().buildIndex + 1);
+        Debug.Log("CLICK DETECTADO");
+        SceneManager.LoadScene(1);
 
     }
 
